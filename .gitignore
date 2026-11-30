@@ -1,0 +1,30 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+secrets/
+
+# TLS certificates and private keys
+*.pem
+*.key
+*.p12
+*.pfx
+wazuh_indexer_ssl_certs/
+
+# Logs and runtime data
+*.log
+logs/
+data/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+
+# Windows
+Thumbs.db
+Desktop.ini
