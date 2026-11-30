@@ -1,0 +1,3 @@
+[submodule "wazuh"]
+	path = wazuh
+	url = https://github.com/wazuh/wazuh-docker.git
